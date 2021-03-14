@@ -13,7 +13,7 @@ Implementacja węzła kontrolującego żółwia. Węzeł publikuje wiadomości t
 W pliku wykorzystując wbudowaną bibliotekę tkinter tworzone jest okno do przechwytywania wciśniętych z klawiatury przycisków. Na podstawie odczytów publikowana jest odpowiednia wiadomość na wyżej wspomnianym temacie. Okno do przechwytywania działa w ramach węzła controller.
 
 ### controller_launch.py
-Launch file uruchamiający węzeł controller z przypisaną nazwą control i węzeł “turtlesim_node” z pakietu turtlesim, z przypisaną nazwą sim.
+Launch file uruchamiający węzeł control z przypisaną nazwą control i węzeł “turtlesim_node” z pakietu turtlesim, z przypisaną nazwą sim.
 
 ***
 
@@ -51,6 +51,9 @@ Sterowanie można zmienić modyfikując parametry ros2 w launch file’u lub kom
 ***
 
 ## Schemat struktury
+
+Namespace: lab1
+Węzęł control publikuje wiadomości typu Twist na temacie /turtle1/cmd_vel. Z tego tematu pozycję pobiera węzęł sim (turtlesim_node) i przeprowadza symulację z wizualizacją.
 
 ![](https://user-images.githubusercontent.com/69938154/111075132-c6f19e00-84e6-11eb-9b62-8e4efb9b9a86.png)
 
