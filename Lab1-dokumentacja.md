@@ -7,13 +7,13 @@ W folderze “turtle_conroller” oprócz domyślnych plików konfiguracyjnych z
 * key_capturer.py
 
 ### controller.py:
-Implementacja węzła kontrolującego żółwia. Węzeł publikuje wiadomości typu Twist (Odpowiedzialne za określenie prędkości określonych ruchów) żółwia na temacie /turtle1/cmd_vel w ramach namespace’a “lab1”. Cały pakiet działa w ramach tego namespace’a.
+Implementacja węzła kontrolującego żółwia o nazwie control. Węzeł publikuje wiadomości typu Twist żółwia na temacie /turtle1/cmd_vel w ramach namespace’a “lab1”. Cały pakiet działa w ramach tego namespace’a.
 
 ### key_capturer.py
-W pliku wykorzystując wbudowaną bibliotekę tkinter tworzone jest okno do przechwytywania wciśniętych z klawiatury przycisków. Na podstawie odczytów publikowana jest odpowiednia wiadomość na wyżej wspomnianym temacie. Okno do przechwytywania działa w ramach węzła controller.
+W pliku wykorzystując wbudowaną bibliotekę tkinter tworzone jest okno do przechwytywania wciśniętych z klawiatury przycisków. Na podstawie odczytów publikowana jest odpowiednia wiadomość na wyżej wspomnianym temacie. Okno do przechwytywania działa w ramach węzła control.
 
 ### controller_launch.py
-Launch file uruchamiający węzeł control z przypisaną nazwą control i węzeł “turtlesim_node” z pakietu turtlesim, z przypisaną nazwą sim.
+Launch file uruchamiający węzeł control i węzeł “turtlesim_node” z pakietu turtlesim, z przypisaną nazwą sim.
 
 ***
 
@@ -37,10 +37,10 @@ Launch file uruchamiający węzeł control z przypisaną nazwą control i węze�
 
 Za domyślne klawisze poruszania się żółwia przypisane są:
 
-* **w** jazda do przodu ( nazwa parametru: “forward”)
-* **s** do tyłu ( nazwa parametru: “backwards”)
-* **a** skręt w lewo ( nazwa parametru: “left”)
-* **d** skręt w prawo ( nazwa parametru: “right”)
+* **w** jazda do przodu ( nazwa parametru węzła: “forward”)
+* **s** do tyłu ( nazwa parametru węzła: “backwards”)
+* **a** skręt w lewo ( nazwa parametru węzła: “left”)
+* **d** skręt w prawo ( nazwa parametru węzła: “right”)
 
 Sterowanie można zmienić modyfikując parametry ros2 w launch file’u lub komendą:
 
