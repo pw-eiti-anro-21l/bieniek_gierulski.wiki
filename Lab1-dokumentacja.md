@@ -1,16 +1,16 @@
 # Lab1 dokumentacja
 
-W folderze “turtle_conroller” oprócz domyślnych plików konfiguracyjnych znajdują się umieszczone w odpowiednich pod folderach pliki:
+W folderze “turtle_conroller” oprócz domyślnych plików konfiguracyjnych znajdują się umieszczone w odpowiednich podkatalogach pliki:
 
 * controller_launch.py
 * controller.py
 * key_capturer.py
 
 ### controller.py:
-Implementacja węzła kontrolującego żółwia o nazwie control. Węzeł publikuje wiadomości typu Twist żółwia na temacie /turtle1/cmd_vel w ramach namespace’a “lab1”. Cały pakiet działa w ramach tego namespace’a.
+Implementacja węzła kontrolującego żółwia o nazwie control. Węzeł publikuje wiadomości typu Twist na temacie /turtle1/cmd_vel w ramach namespace’a “lab1”. Cały pakiet działa w ramach tego namespace’a.
 
 ### key_capturer.py
-W pliku wykorzystując wbudowaną bibliotekę tkinter tworzone jest okno do przechwytywania wciśniętych z klawiatury przycisków. Na podstawie odczytów publikowana jest odpowiednia wiadomość na wyżej wspomnianym temacie. Okno do przechwytywania działa w ramach węzła control.
+Wykorzystując wbudowaną bibliotekę tkinter tworzone jest okno do przechwytywania wciśniętych z klawiatury przycisków. Na podstawie odczytów publikowana jest odpowiednia wiadomość na wyżej wspomnianym temacie. Okno do przechwytywania działa w ramach węzła control.
 
 ### controller_launch.py
 Launch file uruchamiający węzeł control i węzeł “turtlesim_node” z pakietu turtlesim, z przypisaną nazwą sim.
