@@ -47,7 +47,7 @@ Poruszanie stawami - joint_state_publisher
 ![Screenshot from 2021-04-10 22-36-43](https://user-images.githubusercontent.com/69938154/114284003-3fe40700-9a4d-11eb-9f59-bfc45771caec.png)
 
 # Testy
-Do testów uzytea komenda ros2 topic echo do podsłuchu parametrów tematów joint_states oraz tf. Poniżej przedstawiono 3 zrzuty ekranu pokazujące wartości elementów tematów i ich zmianę spowodowaną manipulacją pozycją jointów poruszanych za pomocą
+Do testów użyta została komenda ros2 topic echo do podsłuchu parametrów tematów joint_states oraz tf. Poniżej przedstawiono 3 zrzuty ekranu pokazujące wartości elementów tematów i ich zmianę spowodowaną manipulacją pozycją jointów poruszanych za pomocą joint_state_publisher_gui
 
 ![Screenshot from 2021-04-11 00-51-21](https://user-images.githubusercontent.com/80110151/114286870-e1298800-9a62-11eb-956b-7478c72cb83d.png)
 
