@@ -51,6 +51,7 @@ Do testów uzytea komenda ros2 topic echo do podsłuchu parametrów tematów joi
 
 ![Screenshot from 2021-04-11 00-51-21](https://user-images.githubusercontent.com/80110151/114286870-e1298800-9a62-11eb-956b-7478c72cb83d.png)
 
+![Screenshot from 2021-04-11 00-51-25](https://user-images.githubusercontent.com/80110151/114286897-05856480-9a63-11eb-90c1-2e73bc698ebe.png)
 
 
-
+![Screenshot from 2021-04-11 00-51-38](https://user-images.githubusercontent.com/80110151/114286899-07e7be80-9a63-11eb-800a-cfde81c4d259.png)
