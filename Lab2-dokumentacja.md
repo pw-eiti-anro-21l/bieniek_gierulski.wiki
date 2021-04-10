@@ -35,5 +35,14 @@ Domyślnie template robota w plikach .urdf jest przeznaczony do powyższych 5 li
 5. W celu wizualizacji ruchomego robota `ros2 launch urdf_move robot_not_fixed.launch.py` i w drugim terminalu `ros2 launch urdf_move move_robot.launch.py`
 
 # Schemat struktury w urdf
+![untitled](https://user-images.githubusercontent.com/69938154/114283788-e4654980-9a4b-11eb-9729-ba3fecb7ecad.png)
+
+# Struktura systemu komunikacji
+Wizualizacja robota - robot_state_publisher
+Poruszanie stawami - joint_state_publisher
+![Screenshot from 2021-04-10 22-36-43](https://user-images.githubusercontent.com/69938154/114284003-3fe40700-9a4d-11eb-9f59-bfc45771caec.png)
+
+# Testy
+Do testów użyto rqt_plot. Poniżej przedstawiono wykresy pozycji jointów poruszanych za pomocą joint_state_publisher_gui.
 
 
