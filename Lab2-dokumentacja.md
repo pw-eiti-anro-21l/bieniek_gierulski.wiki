@@ -36,6 +36,7 @@ Domyślnie template robota w plikach .urdf jest przeznaczony do powyższych 5 li
 
 # Schemat struktury w urdf
 ![untitled](https://user-images.githubusercontent.com/69938154/114283788-e4654980-9a4b-11eb-9729-ba3fecb7ecad.png)
+![Screenshot from 2021-04-10 22-49-04](https://user-images.githubusercontent.com/69938154/114284273-01e7e280-9a4f-11eb-8566-88c498778f14.png)
 
 # Struktura systemu komunikacji
 Wizualizacja robota - robot_state_publisher
