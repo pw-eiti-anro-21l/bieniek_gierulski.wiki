@@ -34,3 +34,6 @@ Domyślnie template robota w plikach .urdf jest przeznaczony do powyższych 5 li
 4. W celu wizualizacji nieruchomego robota `ros2 launch urdf_move fixed_robot.launch.py`
 5. W celu wizualizacji ruchomego robota `ros2 launch urdf_move robot_not_fixed.launch.py` i w drugim terminalu `ros2 launch urdf_move move_robot.launch.py`
 
+# Schemat struktury w urdf
+
+
