@@ -8,8 +8,8 @@
 * **r2d2.rviz** - plik ze szkieletem robota w rviz
 * **r2dr.urdf.xacro.xml** - plik z zapisem robota w urdf z ruchomymi jointami, pobiera parametry z pliku yaml
 * **r2d2_fixed.urdf.xacro.xml** - plik z zapisem robota w urdf z nieruchomymi jointami, pobiera parametry z pliku yaml
-* **fixed_robot.py** - launch file wizualizujący nieruchomego robota
-* **robot_not_fixed.py** i move_robot.py - launch file do wizualizacji ruchomego robota
+* **fixed_robot.launch.py** - launch file wizualizujący nieruchomego robota
+* **robot_not_fixed.launch.py** i move_robot.launch.py - launch file do wizualizacji ruchomego robota
 
 # Instrukcja uruchamiania
 Plik yaml jest zamieszczony w ramach pakietu w folderze urdf. W celu zmiany tego pliku należy zmienić plik dh.txt w folderze urdf_move. Wzór pliku dh.txt:
@@ -31,6 +31,6 @@ Domyślnie template robota w plikach .urdf jest przeznaczony do powyższych 5 li
 1. Zmienić tabelę DH i ewentualnie pliku urdf.
 2. Wywołać komendę `python3 converter.py` w folderze z tablicą dh i plikiem converter.py, żeby wygenerować plik yaml z parametrami
 3. Przejść do katalogu roboczego i wywołać `colcon build --symlink-install --packages-select urdf_move` i `. install/setup.bash`
-4. W celu wizualizacji nieruchomego robota `ros2 launch urdf_move fixed_robot.py`
-5. W celu wizualizacji ruchomego robota `ros2 launch urdf_move robot_not_fixed.py` i w drugim terminalu `ros2 launch urdf_move move_robot.py`
+4. W celu wizualizacji nieruchomego robota `ros2 launch urdf_move fixed_robot.launch.py`
+5. W celu wizualizacji ruchomego robota `ros2 launch urdf_move robot_not_fixed.launch.py` i w drugim terminalu `ros2 launch urdf_move move_robot.launch.py`
 
