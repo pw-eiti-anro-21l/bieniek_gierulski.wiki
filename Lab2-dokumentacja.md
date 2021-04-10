@@ -39,8 +39,11 @@ Domyślnie template robota w plikach .urdf jest przeznaczony do powyższych 5 li
 ![Screenshot from 2021-04-10 22-49-04](https://user-images.githubusercontent.com/69938154/114284273-01e7e280-9a4f-11eb-8566-88c498778f14.png)
 
 # Struktura systemu komunikacji
+
 Wizualizacja robota - robot_state_publisher
+
 Poruszanie stawami - joint_state_publisher
+
 ![Screenshot from 2021-04-10 22-36-43](https://user-images.githubusercontent.com/69938154/114284003-3fe40700-9a4d-11eb-9f59-bfc45771caec.png)
 
 # Testy
