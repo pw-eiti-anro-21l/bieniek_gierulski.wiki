@@ -47,11 +47,6 @@ Poruszanie stawami - joint_state_publisher
 ![Screenshot from 2021-04-10 22-36-43](https://user-images.githubusercontent.com/69938154/114284003-3fe40700-9a4d-11eb-9f59-bfc45771caec.png)
 
 # Testy
-Do testów użyta została komenda ros2 topic echo do podsłuchu parametrów tematów joint_states oraz tf. Poniżej przedstawiono 3 zrzuty ekranu pokazujące wartości elementów tematów i ich zmianę spowodowaną manipulacją pozycją jointów poruszanych za pomocą joint_state_publisher_gui
+Do testów użyte zostało narzędzie rqt_plot . Zmianie parametrów w joint_state_publisher_gui toważyszy ruch robota zasygnalizowany skokiem wartości parametrów co widać na poniższym obrazie:
 
-![Screenshot from 2021-04-11 00-51-21](https://user-images.githubusercontent.com/80110151/114286870-e1298800-9a62-11eb-956b-7478c72cb83d.png)
-
-![Screenshot from 2021-04-11 00-51-25](https://user-images.githubusercontent.com/80110151/114286897-05856480-9a63-11eb-90c1-2e73bc698ebe.png)
-
-
-![Screenshot from 2021-04-11 00-51-38](https://user-images.githubusercontent.com/80110151/114286899-07e7be80-9a63-11eb-800a-cfde81c4d259.png)
+![image](https://user-images.githubusercontent.com/80110151/115432023-3ce3d600-a206-11eb-8433-83a87b755895.png)
