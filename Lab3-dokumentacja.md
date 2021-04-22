@@ -1,5 +1,5 @@
 # Wymagania
-* zainstalowany joint_state_publisher i joint_state_publisher_gui
+* zainstalowany joint_state_publisher,joint_state_publisher_gui,PyKDL
 * zainstalowane xacro
 
 # Opis
@@ -7,9 +7,9 @@
 * **converter.py** - uniwersalny konwerter DH na RPY i inne parametry zgodne z urdf. Generuje plik yaml z parametrami.
 * **r2d2.rviz** - plik ze szkieletem robota w rviz
 * **r2dr.urdf.xacro.xml** - plik z zapisem robota w urdf z ruchomymi jointami, pobiera parametry z pliku yaml
-* **r2d2_fixed.urdf.xacro.xml** - plik z zapisem robota w urdf z nieruchomymi jointami, pobiera parametry z pliku yaml
-* **fixed_robot.launch.py** - launch file wizualizujący nieruchomego robota
-* **robot_not_fixed.launch.py** i move_robot.launch.py - launch file do wizualizacji ruchomego robota
+* **robot_not_fixed.launch.py** - launch file uruchamiający rviz , okienko joint_state_publisher_guioraz wizualizujący robota
+* **non_kdl.launch.py** - launch file uruchamiający węzeł rozwiązujący prostą kinematykę bez uzycia kdl
+* **kdl.launch.py** - launch file uruchamiający węzeł rozwiązujący prostą kinematykę z użyciem kdl
 
 # Instrukcja uruchamiania
 Plik yaml jest zamieszczony w ramach pakietu w folderze urdf. W celu zmiany tego pliku należy zmienić plik dh.txt w folderze urdf_move. Wzór pliku dh.txt:
