@@ -12,7 +12,7 @@
 * **kdl.launch.py** - launch file uruchamiający węzeł rozwiązujący prostą kinematykę z użyciem kdl
 
 # Instrukcja uruchamiania
-Plik yaml jest zamieszczony w ramach pakietu w folderze urdf. W celu zmiany tego pliku należy zmienić plik dh.txt w folderze urdf_move. Wzór pliku dh.txt:
+Plik yaml jest zamieszczony w ramach pakietu w folderze urdf. W celu zmiany tego pliku należy zmienić plik dh.txt w folderze lab3_essential. Wzór pliku dh.txt:
 
 a d alpha theta name
 
@@ -30,9 +30,8 @@ Domyślnie template robota w plikach .urdf jest przeznaczony do powyższych 5 li
 
 1. Zmienić tabelę DH i ewentualnie pliku urdf.
 2. Wywołać komendę `python3 converter.py` w folderze z tablicą dh i plikiem converter.py, żeby wygenerować plik yaml z parametrami
-3. Przejść do katalogu roboczego i wywołać `colcon build --symlink-install --packages-select urdf_move` i `. install/setup.bash`
-4. W celu wizualizacji nieruchomego robota `ros2 launch urdf_move fixed_robot.launch.py`
-5. W celu wizualizacji ruchomego robota `ros2 launch urdf_move robot_not_fixed.launch.py` i w drugim terminalu `ros2 launch urdf_move move_robot.launch.py`
+3. Przejść do katalogu roboczego i wywołać `colcon build --symlink-install --packages-select lab3_essential` i `. install/setup.bash`
+4. W celu wizualizacji ruchomego robota `ros2 launch lab3_essential robot_not_fixed.launch.py` i w drugim terminalu `ros2 launch lab3_essential kdl.launch.py` oraz w trzecim terminalu `ros2 launch lab3_essential non_kdl.launch.py`
 
 # Schemat struktury w urdf
 ![untitled](https://user-images.githubusercontent.com/69938154/114283788-e4654980-9a4b-11eb-9729-ba3fecb7ecad.png)
@@ -51,6 +50,10 @@ Poruszanie stawami - joint_state_publisher
 ![Screenshot from 2021-04-22 22-38-40](https://user-images.githubusercontent.com/80110151/115782912-824a0400-a3bc-11eb-945a-cb41e2b6717f.png)
 
 # Testy
-Do testów użyte zostało narzędzie rqt_plot . Zmianie parametrów w joint_state_publisher_gui toważyszy ruch robota zasygnalizowany skokiem wartości parametrów co widać na poniższym obrazie:
+Do testów użyte zostało narzędzie rqt_plot . Zmianie parametrów w joint_state_publisher_gui toważyszy ruch robota zasygnalizowany skokiem wartości parametrów co widać na poniższych obrazach:
 
-![image](https://user-images.githubusercontent.com/80110151/115432023-3ce3d600-a206-11eb-8433-83a87b755895.png)
+![Screenshot from 2021-04-22 23-24-04](https://user-images.githubusercontent.com/80110151/115787461-8547f300-a3c2-11eb-9936-794104c8de2e.png)
+![Screenshot from 2021-04-22 23-24-17](https://user-images.githubusercontent.com/80110151/115787467-87aa4d00-a3c2-11eb-9f6c-58af01487fcd.png)
+![Screenshot from 2021-04-22 23-24-38](https://user-images.githubusercontent.com/80110151/115787474-88db7a00-a3c2-11eb-855e-ac453ce36227.png)
+
+Jak przedstawiają wykresy przy zmianie parametrów  w joint_state_publisher_gui śledzenie końcówki z użyciem kdl oraz bez użycia kdl ma taką samą skuteczność . Wskazuje na to także ustawienie strzałek przyłączonych do końcówki robota . Pokrywają się one . Zielonja sygnalizuje obliczenia z użyciem kdl a czerwona bez użycia kdl.
