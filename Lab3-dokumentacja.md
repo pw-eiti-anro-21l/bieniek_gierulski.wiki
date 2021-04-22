@@ -44,7 +44,11 @@ Wizualizacja robota - robot_state_publisher
 
 Poruszanie stawami - joint_state_publisher
 
-![Screenshot from 2021-04-10 22-36-43](https://user-images.githubusercontent.com/69938154/114284003-3fe40700-9a4d-11eb-9f59-bfc45771caec.png)
+Śledzenie położenia końcówki bez użycia kdl - non_kdl
+
+Śledzenie położenia końcówki z użyciem kdl - kdl_fk
+
+![Screenshot from 2021-04-22 22-38-40](https://user-images.githubusercontent.com/80110151/115782912-824a0400-a3bc-11eb-945a-cb41e2b6717f.png)
 
 # Testy
 Do testów użyte zostało narzędzie rqt_plot . Zmianie parametrów w joint_state_publisher_gui toważyszy ruch robota zasygnalizowany skokiem wartości parametrów co widać na poniższym obrazie:
