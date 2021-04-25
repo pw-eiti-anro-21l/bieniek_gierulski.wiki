@@ -7,7 +7,7 @@
 * **converter.py** - uniwersalny konwerter DH na RPY i inne parametry zgodne z urdf. Generuje plik yaml z parametrami.
 * **r2d2.rviz** - plik ze szkieletem robota w rviz
 * **r2dr.urdf.xacro.xml** - plik z zapisem robota w urdf z ruchomymi jointami, pobiera parametry z pliku yaml
-* **robot_not_fixed.launch.py** - launch file uruchamiający rviz , okienko joint_state_publisher_guioraz wizualizujący robota
+* **rviz.launch.py** - launch file uruchamiający rviz , okienko joint_state_publisher_guioraz wizualizujący robota
 * **non_kdl.launch.py** - launch file uruchamiający węzeł rozwiązujący prostą kinematykę bez uzycia kdl
 * **kdl.launch.py** - launch file uruchamiający węzeł rozwiązujący prostą kinematykę z użyciem kdl
 
@@ -31,7 +31,7 @@ Domyślnie template robota w plikach .urdf jest przeznaczony do powyższych 5 li
 1. Zmienić tabelę DH i ewentualnie pliku urdf.
 2. Wywołać komendę `python3 converter.py` w folderze z tablicą dh i plikiem converter.py, żeby wygenerować plik yaml z parametrami
 3. Przejść do katalogu roboczego i wywołać `colcon build --symlink-install --packages-select lab3_essential` i `. install/setup.bash`
-4. W celu wizualizacji ruchomego robota `ros2 launch lab3_essential robot_not_fixed.launch.py` i w drugim terminalu `ros2 launch lab3_essential kdl.launch.py` oraz w trzecim terminalu `ros2 launch lab3_essential non_kdl.launch.py`
+4. W celu wizualizacji ruchomego robota `ros2 launch lab3_essential rviz.launch.py` i w drugim terminalu `ros2 launch lab3_essential kdl.launch.py` oraz w trzecim terminalu `ros2 launch lab3_essential non_kdl.launch.py`
 
 # Schemat struktury w urdf
 ![untitled](https://user-images.githubusercontent.com/69938154/114283788-e4654980-9a4b-11eb-9729-ba3fecb7ecad.png)
