@@ -8,7 +8,7 @@
 * **r2d2.rviz** - plik ze szkieletem robota w rviz
 * **r2dr.urdf.xacro.xml** - plik z zapisem robota w urdf z ruchomymi jointami, pobiera parametry z pliku yaml
 * **rviz.launch.py** - launch file uruchamiający rviz , okienko joint_state_publisher_guioraz wizualizujący robota
-* **non_kdl.launch.py** - launch file uruchamiający węzeł rozwiązujący prostą kinematykę bez uzycia kdl
+* **non_kdl.launch.py** - launch file uruchamiający węzeł rozwiązujący prostą kinematykę bez użycia kdl
 * **kdl.launch.py** - launch file uruchamiający węzeł rozwiązujący prostą kinematykę z użyciem kdl
 
 # Instrukcja uruchamiania
@@ -50,10 +50,10 @@ Poruszanie stawami - joint_state_publisher
 ![Screenshot from 2021-04-22 22-38-40](https://user-images.githubusercontent.com/80110151/115782912-824a0400-a3bc-11eb-945a-cb41e2b6717f.png)
 
 # Testy
-Do testów użyte zostało narzędzie rqt_plot . Zmianie parametrów w joint_state_publisher_gui toważyszy ruch robota zasygnalizowany skokiem wartości parametrów co widać na poniższych obrazach:
+Do testów użyte zostało narzędzie rqt_plot . Zmianie parametrów w joint_state_publisher_gui towarzyszy ruch robota zasygnalizowany skokiem wartości parametrów co widać na poniższych obrazach:
 
 ![Screenshot from 2021-04-22 23-24-04](https://user-images.githubusercontent.com/80110151/115787461-8547f300-a3c2-11eb-9936-794104c8de2e.png)
 ![Screenshot from 2021-04-22 23-24-17](https://user-images.githubusercontent.com/80110151/115787467-87aa4d00-a3c2-11eb-9f6c-58af01487fcd.png)
 ![Screenshot from 2021-04-22 23-24-38](https://user-images.githubusercontent.com/80110151/115787474-88db7a00-a3c2-11eb-855e-ac453ce36227.png)
 
-Jak przedstawiają wykresy przy zmianie parametrów  w joint_state_publisher_gui śledzenie końcówki z użyciem kdl oraz bez użycia kdl ma taką samą skuteczność . Wskazuje na to także ustawienie strzałek przyłączonych do końcówki robota . Pokrywają się one . Zielonja sygnalizuje obliczenia z użyciem kdl a czerwona bez użycia kdl.
+Jak przedstawiają wykresy przy zmianie parametrów  w joint_state_publisher_gui śledzenie końcówki z użyciem kdl oraz bez użycia kdl ma taką samą skuteczność . Wskazuje na to także ustawienie strzałek przyłączonych do końcówki robota . Pokrywają się one . Zielona sygnalizuje obliczenia z użyciem kdl a czerwona bez użycia kdl.
