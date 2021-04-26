@@ -56,4 +56,6 @@ Do testów użyte zostało narzędzie rqt_plot . Zmianie parametrów w joint_sta
 ![Screenshot from 2021-04-22 23-24-17](https://user-images.githubusercontent.com/80110151/115787467-87aa4d00-a3c2-11eb-9f6c-58af01487fcd.png)
 ![Screenshot from 2021-04-22 23-24-38](https://user-images.githubusercontent.com/80110151/115787474-88db7a00-a3c2-11eb-855e-ac453ce36227.png)
 
+![lab3](https://user-images.githubusercontent.com/69938154/116067736-bd348c00-a689-11eb-933a-941174d6f1b4.png)
+
 Jak przedstawiają wykresy przy zmianie parametrów  w joint_state_publisher_gui śledzenie końcówki z użyciem kdl oraz bez użycia kdl ma taką samą skuteczność . Wskazuje na to także ustawienie strzałek przyłączonych do końcówki robota . Pokrywają się one . Zielona sygnalizuje obliczenia z użyciem kdl a czerwona bez użycia kdl.
