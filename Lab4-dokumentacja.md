@@ -43,3 +43,13 @@ xyz dla : 0.5 1 1.5 0.5 1 1.5 10 "linear"
 
 ![linear_xyz_0 5_1_1 5](https://user-images.githubusercontent.com/80110151/117584448-66a96200-b10d-11eb-9929-c50188bdbd19.png)
 
+
+![Screenshot from 2021-05-10 00-22-57](https://user-images.githubusercontent.com/80110151/117588819-45a13b00-b126-11eb-928d-98ab19e97686.png)
+
+linear dla : 0.5 3.14 1.57 10
+
+![Screenshot from 2021-05-10 00-25-01](https://user-images.githubusercontent.com/80110151/117588820-46d26800-b126-11eb-93aa-a3197b59dc12.png)
+
+cubic dla : 0.5 3.14 1.57 10
+
+![cubic](https://user-images.githubusercontent.com/80110151/117588821-48039500-b126-11eb-804d-3c17beabea02.png)
