@@ -1,7 +1,11 @@
-POINT:
+jint sstr:
+![Screenshot from 2021-05-09 22-58-51](https://user-images.githubusercontent.com/69938154/117586720-2ef4e700-b11a-11eb-8b2a-c9df99a10be8.png)
+
+OINT:
 struktura:
 
-![Screenshot from 2021-05-09 19-54-19](https://user-images.githubusercontent.com/80110151/117584434-47123980-b10d-11eb-9512-1ae2632eb7c8.png)
+![Screenshot from 2021-05-09 23-04-54](https://user-images.githubusercontent.com/69938154/117586914-7def4c00-b11b-11eb-90a1-25bf1d5e4d44.png)
+
 
 rviz dla : 0.5 1 1.5 0.5 1 1.5 10 
 
