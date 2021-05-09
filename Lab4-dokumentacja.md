@@ -37,12 +37,12 @@ Dobrze jest dodać w rvizie odpowiednie topici do wizualizacji - 'interpolator_p
 
 
 # Struktura systemu komunikacji - interpolator końcówki
-![Screenshot from 2021-05-09 22-58-51](https://user-images.githubusercontent.com/69938154/117586720-2ef4e700-b11a-11eb-8b2a-c9df99a10be8.png)
+![Screenshot from 2021-05-10 01-51-16](https://user-images.githubusercontent.com/69938154/117591015-843cf280-b132-11eb-8df4-7dc4f258ed61.png)
 Wywoływany jest serwis interpolator przez klienta. Ten serwis publikuje położenia jointów na joint_states. No_kdl czyta położenia jointów, oblicza pozycję końcówki i publikuje ją na trajectory.
 
 
 # Struktura systemu komunikacji - interpolator układu współrzędnych
-![Screenshot from 2021-05-10 00-29-10](https://user-images.githubusercontent.com/69938154/117588928-e859b980-b126-11eb-855f-20f7c02ecb1e.png)
+![Screenshot from 2021-05-10 01-19-09](https://user-images.githubusercontent.com/69938154/117591005-6c656e80-b132-11eb-9871-671431f58dc4.png)
 Wywoływany jest serwis interpolator_point. Publikuje trajektorię i pozycję układu współrzędnych na trajectory_point i 
 
 
