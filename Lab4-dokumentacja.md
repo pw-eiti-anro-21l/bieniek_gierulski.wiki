@@ -6,10 +6,10 @@
 * interpolator.py - serwis przyjmujący zadane pozycje jointów i realizujący interpolację liniową lub wielomianem trzeciego stopnia, publikuje nowe pozycje jointów na topicu joint_states
 * interpolation_methods.py - funkcje pomocnicze do interpolator.py
 * no_kdl.py - na podstawie pozycji jointów oblicza pozycję końcówki i publikuje ją na topicu non_kdl. Publikuje również MarkerArray na topicu trajectory - jest to trajektoria ruchu końcówki.
-* jint.py - klient serwisu Interpolation. Parametry wywołania: <joint1_position> <joint2_position> <joint3_position> <time> <method>
-* interpolator_point.py - plik analogiczny do interpolator.py. Interpoluje pozycję dowolnego układy współrzędnych, a nie końcówki robota.
+* jint.py - klient serwisu Interpolation. Parametry wywołania: (joint1_position joint2_position joint3_position time method). Method = 'linear' lub 'cubic'
+* interpolator_point.py - plik analogiczny do interpolator.py. Interpoluje pozycję dowolnego układu współrzędnych, a nie końcówki robota.
 * interpolation_methods_point.py - plik analogiczny do interpolation_methods.py. Interpoluje pozycję dowolnego układy współrzędnych, a nie końcówki robota.
-* oint.py - klient serwisu InterpolationPoint. Parametry wywołania: <x> <y> <z> <roll> <pitch> <yaw> <time> <method>
+* oint.py - klient serwisu InterpolationPoint. Parametry wywołania: (x y z roll pitch yaw time method)
 * draw_marker_array.py - publikuje MarkerArray na topicu trajectory_point - jest to tor ruchu interpolowanego układu współrzędnych.
 
 # Instrukcja uruchomienia interpolacji końcówki robota
@@ -43,7 +43,7 @@ Wywoływany jest serwis interpolator przez klienta. Ten serwis publikuje położ
 
 # Struktura systemu komunikacji - interpolator układu współrzędnych
 ![Screenshot from 2021-05-10 01-19-09](https://user-images.githubusercontent.com/69938154/117591005-6c656e80-b132-11eb-9871-671431f58dc4.png)
-Wywoływany jest serwis interpolator_point. Publikuje trajektorię i pozycję układu współrzędnych na trajectory_point i 
+Wywoływany jest serwis interpolator_point. Publikuje pozycję układu współrzędnych na interpolator_point i trajektorię na trajectory_point.
 
 
 # Testy dla interpolacji układu
