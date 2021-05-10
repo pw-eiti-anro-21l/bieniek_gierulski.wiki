@@ -31,7 +31,7 @@ Dobrze jest dodać w rvizie odpowiednie topici do wizualizacji - 'trajectory' i 
 4. `ros2 launch lab4 point.launch.py` w pierwszym terminalu
 5. `ros2 run lab4 interpolator_Point` w drugim
 6. `ros2 run lab4 marker_array_drawer` w trzecim
-6. wywołanie serwisu `ros2 run lab4 oint <joint1> <x> <y> <z> <roll> <pitch> <yaw> <czas> <metoda: 'linear'/'cubic'>`
+6. wywołanie serwisu `ros2 run lab4 oint <x> <y> <z> <roll> <pitch> <yaw> <czas> <metoda: 'linear'/'cubic'>`
 
 Dobrze jest dodać w rvizie odpowiednie topici do wizualizacji - 'interpolator_point' i 'trajectory_point' 
 
