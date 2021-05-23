@@ -29,3 +29,15 @@ Warto dodać w rvizie do wizualizacji topic interpolator_point - interpolowaną 
 /oint jest klientem serwisu /interpolator_point. Ten serwis subskrybuje /joint_states, aby w momencie wywołania wiedzieć gdzie aktualnie znajduje się końcówka robota i z tego punktu zacząć interpolację. Wynik tej interpolacji publikuje na temacie /interpolator_point. Ten topic jest wizualizowany w rviz. Topic /interpolator_point jest subskrybowany przez węzeł inv_kin. Ten węzeł oblicza kinematykę odwrotną i publikuje wynik na topicu /joint_states.
 
 # Testy systemu
+
+Rysowanie elipsy o parametrach a = 0.5 , b = 1 
+
+![Screenshot from 2021-05-23 21-34-22](https://user-images.githubusercontent.com/80110151/119275601-4baf1580-bc16-11eb-92bc-851c4964c012.png)
+
+Rysowanie prostokątu o parametrach a = 0.5 , b = 1 
+
+![Screenshot from 2021-05-23 21-36-58](https://user-images.githubusercontent.com/80110151/119275602-4d78d900-bc16-11eb-9510-e2fa649a2575.png)
+
+Ruch robota przy użyciu oint do pozycji x = 1, y = -1 , z = 1 a następnie do x = 1, y = 1 , z = 1 
+
+![Screenshot from 2021-05-23 22-20-07](https://user-images.githubusercontent.com/80110151/119275671-aa748f00-bc16-11eb-9f8b-1eb393fde156.png)
