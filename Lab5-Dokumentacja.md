@@ -26,6 +26,6 @@ Warto dodać w rvizie do wizualizacji topic interpolator_point - interpolowaną 
 
 # Struktura systemu komunikacji
 ![Screenshot from 2021-05-23 16-45-32](https://user-images.githubusercontent.com/69938154/119265294-75504880-bbe6-11eb-852f-12438e4e7a48.png)
-/oint jest klientem serwisu /interpolator_point. Ten serwis subskrybuje /joint_states, aby w momencie wywołania wiedzieć gdzie aktualnie znajduje się końcówka robota i z tego punktu zacząć interpolację. Wynik tej interpolacji publikuje na temacie /interpolator_point. Ten topic jest wizualizowany w rviz. Topic/interpolator_point jest subskrybowany przez węzeł inv_kin. Ten węzeł oblicza kinematykę odwrotną i publikuje wynik na topicu /joint_states.
+/oint jest klientem serwisu /interpolator_point. Ten serwis subskrybuje /joint_states, aby w momencie wywołania wiedzieć gdzie aktualnie znajduje się końcówka robota i z tego punktu zacząć interpolację. Wynik tej interpolacji publikuje na temacie /interpolator_point. Ten topic jest wizualizowany w rviz. Topic /interpolator_point jest subskrybowany przez węzeł inv_kin. Ten węzeł oblicza kinematykę odwrotną i publikuje wynik na topicu /joint_states.
 
 # Testy systemu
