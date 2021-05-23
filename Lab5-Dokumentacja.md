@@ -5,8 +5,9 @@
 * interpolation_methods_point.py - plik z poprzedniego laboratorium. Zawiera funkcje obliczające kolejne położenia interpolowanego układu współrzędnych serwisem InterpolationPoint.
 * interpolator.py - plik z poprzedniego laboratorium. Definiuje serwis Interpolation, interpolujący położenie złącz robota.
 * interpolation_methods.py - plik z poprzedniego laboratorium. Zawiera funkcje obliczające kolejne położenia interpolowanych złącz serwisem Interpolation.
-* oint.py - klient serwisu InterpolationPoint. Parametry wywołania: **{x} {y} {z} {roll} {pitch} {yaw} {time} {method: linear / cubic}**
-Ten plik można też wywołać z parametrami **{shape: "rectangle" / "elipse"} {a} {b}**. Wtedy robot zacznie rysować określony kształt swoją końcówką. Parametry a i b to wymiary prostokąta lub długości osi elipsy.
+* oint.py - klient serwisu InterpolationPoint. Parametry wywołania: **{x} {y} {z} {roll} {pitch} {yaw} {time} {method: linear / cubic}**.
+
+Ten plik można też wywołać z parametrami **{shape: rectangle / elipse} {a} {b}**. Wtedy robot zacznie rysować określony kształt swoją końcówką. Parametry a i b to wymiary prostokąta lub długości osi elipsy.
 * inv_kin.py - zawiera węzeł pobierający pozycję końcówki - interpolowanego układu współrzędnych. Metodą geometryczną oblicza możliwe rozwiązania zadania kinematyki odwrotnej i wybiera rozwiązanie najbliższe poprzedniemu położeniu jointów. Obliczone położenia jointów publikuje do rviza (temat joint_states).
 * jint.py - klient serwisu Interpolation. Parametry wywołania: **{joint1_pos} {joint1_pos} {joint1_pos} {time} {method: linear / cubic}**
 * marker_array_drawer.py - węzeł rozwiązujący kinematykę prostą i publikujący trajektorię ruchu końcówki robota na temacie trajectory.
