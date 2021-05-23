@@ -41,3 +41,15 @@ Rysowanie prostokątu o parametrach a = 0.5 , b = 1
 Ruch robota przy użyciu oint do pozycji x = 1, y = -1 , z = 1 a następnie do x = 1, y = 1 , z = 1 
 
 ![Screenshot from 2021-05-23 22-20-07](https://user-images.githubusercontent.com/80110151/119275671-aa748f00-bc16-11eb-9f8b-1eb393fde156.png)
+
+
+Wykres przedstawiający pozycje x , y oraz z końcówki obliczaną poprzez węzeł no_kdl oraz interpolation_point.
+
+![wykres](https://user-images.githubusercontent.com/80110151/119275738-f9babf80-bc16-11eb-8fc7-a6469bdf9f43.png)
+
+Jak widać pozycje obliczane obiema metodami są identyczne.
+
+Powiadomienie wyświetlane w konsoli ,gdy zadane parametry nie sa możliwe do osiągnięcia 
+
+
+![Screenshot from 2021-05-23 22-21-19](https://user-images.githubusercontent.com/80110151/119275741-fc1d1980-bc16-11eb-8e0d-76561fae5a69.png)
