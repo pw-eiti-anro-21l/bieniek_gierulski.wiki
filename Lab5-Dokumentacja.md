@@ -3,19 +3,25 @@
 * functions.py - zawiera funkcje pomocnicze wykorzystywane w innych plikach
 * interpolator_point.py - plik z poprzedniego laboratorium. Definiuje serwis InterpolationPoint, interpolujący położenie dowolnego układu współrzędnych.
 * interpolation_methods_point.py - plik z poprzedniego laboratorium. Zawiera funkcje obliczające kolejne położenia interpolowanego układu współrzędnych serwisem InterpolationPoint.
+* interpolator.py - plik z poprzedniego laboratorium. Definiuje serwis Interpolation, interpolujący położenie złącz robota.
+* interpolation_methods.py - plik z poprzedniego laboratorium. Zawiera funkcje obliczające kolejne położenia interpolowanych złącz serwisem Interpolation.
 * oint.py - klient serwisu InterpolationPoint. Parametry wywołania: **{x} {y} {z} {roll} {pitch} {yaw} {time} {method: linear / cubic}**
+Ten plik można też wywołać z parametrami **{shape: "rectangle" / "elipse"} {a} {b}**. Wtedy robot zacznie rysować określony kształt swoją końcówką. Parametry a i b to wymiary prostokąta lub długości osi elipsy.
 * inv_kin.py - zawiera węzeł pobierający pozycję końcówki - interpolowanego układu współrzędnych. Metodą geometryczną oblicza możliwe rozwiązania zadania kinematyki odwrotnej i wybiera rozwiązanie najbliższe poprzedniemu położeniu jointów. Obliczone położenia jointów publikuje do rviza (temat joint_states).
+* jint.py - klient serwisu Interpolation. Parametry wywołania: **{joint1_pos} {joint1_pos} {joint1_pos} {time} {method: linear / cubic}**
+* marker_array_drawer.py - węzeł rozwiązujący kinematykę prostą i publikujący trajektorię ruchu końcówki robota na temacie trajectory.
+* shapes_drawer.py - plik z klasami generującymi punkty elipsy lub prostokąta. Używane do testowania systemu
 * rviz.launch.py - launch file uruchamiający rviza z wczytanym robotem.
+* interpolators.launch.py - launch file uruchamiający wszystkie interpolatory i węzeł inv_kin
 
 # Instrukcja uruchomienia
 1. Pobrać i zbudować pakiet w katalogu roboczym.
 2. `. install/setup.bash` w każdym nowo otwartym terminalu.
 3. `ros2 launch lab5 rviz.launch.py` w pierwszym teminalu.
-4. `ros2 run lab5 interpolator_point` w kolejnym.
-5. `ros2 run lab5 inv_kin` w kolejnym.
-6. `ros2 run lab5 oint {parametry wywołania}` w kolejnym. - uruchamia interpolację
+4. `ros2 launch lab5 interpolators.launch.py` w kolejnym.
+5. `ros2 run lab5 oint {parametry wywołania}` w kolejnym. - uruchamia interpolację
 
-Warto dodać w rvizie do wizualizacji topic interpolator_point - interpolowaną pozycję końcówki robota.
+Warto dodać w rvizie do wizualizacji topic interpolator_point - interpolowaną pozycję końcówki robota oraz topic trajectory - trakejtoria ruchu końcówki robota.
 
 # Struktura systemu komunikacji
 
